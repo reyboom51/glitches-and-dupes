@@ -1,0 +1,17 @@
+> glitchdupes
+  === Glitches & Dupes (all done by hand) ===DUPES Chest Snap: chest on a hopper that drains into another chest. Break the chest right as the hopper pulls an item. Portal Echo: throw an item into a portal, walk through after it within 7 s. Frame Flicker: crouch-punch the item out of a frame, mine the block behind the frame within 0.75 s. Rail Wreck: one-hit a moving chest minecart while it's on a powered activator rail. Piston Crush: crouch within 4 blocks while a piston crushes a shulker box.GLITCHES Speed Glitch: sprint on ice, tap crouch 3x fast. Hold forward to keep it. Trapdoor Clip: trapdoor on a wall at head height, crouch + empty hand, flick it twice fast. Scroll Cancel: spam-scroll your hotbar right before you land: no fall damage. Pearl Freeze: throw a pearl, swap to an empty hand + crouch within 0.5 s. Stand up to release. Slab Launch: crouch on a bottom slab 2 s, release and jump right away.
+COMMAND OK
+> forceload add 0 0
+  Marked chunk [0, 0] in minecraft:overworld to be force loaded
+> setblock 0 100 0 minecraft:chest
+  Changed the block at 0, 100, 0
+> setblock 0 99 0 minecraft:hopper
+  Changed the block at 0, 99, 0
+> setblock 0 98 0 minecraft:chest
+  Changed the block at 0, 98, 0
+> item replace block 0 100 0 container.0 with minecraft:diamond 64
+  Replaced a slot at 0, 100, 0 with [Diamond]
+> data get block 0 98 0 Items
+  0, 98, 0 has the following block data: [{count: 5, Slot: 0b, id: "minecraft:diamond"}]
+> stop
+  Stopping the server
