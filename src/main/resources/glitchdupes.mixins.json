@@ -1,0 +1,9 @@
+{
+	"required": true,
+	"package": "dev.glitchdupes.mixin",
+	"compatibilityLevel": "JAVA_21",
+	"mixins": ["HopperBlockEntityAccessor"],
+	"injectors": {
+		"defaultRequire": 1
+	}
+}

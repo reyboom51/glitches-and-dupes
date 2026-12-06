@@ -1,0 +1,11 @@
+net.minecraft.world.level.block.entity.HopperBlockEntity
+net.minecraft.world.entity.item.ItemEntity
+net.minecraft.world.entity.player.Input
+net.minecraft.world.entity.player.Inventory
+net.minecraft.world.entity.decoration.ItemFrame
+net.minecraft.world.entity.decoration.HangingEntity
+net.minecraft.world.entity.decoration.BlockAttachedEntity
+net.minecraft.world.entity.projectile.Projectile
+net.minecraft.world.entity.EntityType
+net.minecraft.world.level.block.Block
+net.minecraft.world.entity.player.Player

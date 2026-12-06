@@ -1,0 +1,21 @@
+{
+	"schemaVersion": 1,
+	"id": "glitchdupes",
+	"version": "${version}",
+	"name": "Glitches & Dupes",
+	"description": "Adds new hand-performed glitches and dupe methods. No keybinds: you pull them off in the world with timing, block setups, portals, pistons and hoppers. Type /glitchdupes in game for the list.",
+	"authors": ["Rey"],
+	"license": "MIT",
+	"icon": "assets/glitchdupes/icon.png",
+	"environment": "*",
+	"entrypoints": {
+		"main": ["dev.glitchdupes.GlitchDupes"]
+	},
+	"depends": {
+		"fabricloader": ">=0.18.1",
+		"minecraft": "~1.21.11",
+		"java": ">=21",
+		"fabric-api": "*"
+	},
+	"mixins": ["glitchdupes.mixins.json"]
+}
